@@ -16,6 +16,7 @@ void nitro_create_vcpu_hook(struct kvm_vcpu *vcpu){
   init_completion(&(vcpu->nitro.k_wait_cv));
   sema_init(&(vcpu->nitro.n_wait_sem),0);
 }
+~~~
 
 Then, when the traps are set
 ~~~C
